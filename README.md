@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Wajid Mohammad 👋
 
-<!--
-**Wajid02/Wajid02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Data Scientist | Data Analytics Engineer  
+📍 Houston, TX, USA  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+- 📊 Learning Data Science, Machine Learning & AI
+- 🐍 Strong foundation in Python & SQL
+- 📈 Passionate about data-driven decision making
+- 🎯 Goal: Data Scientist / ML Engineer
+
+---
+
+## 🛠️ Skills & Tools
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,linux,vscode" />
+
+---
+
+## 📌 Currently Working On
+- Exploratory Data Analysis (EDA)
+- Statistics & Probability
+- Machine Learning fundamentals
+- Real-world portfolio projects
+
+---
+
+## 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Wajid02&show_icons=true&theme=dark)
+
+---
+
+## 📫 Connect With Me
+- 📧 Email: (add later)
+- 🔗 LinkedIn: (add later)
+
+⭐️ Scroll down to see my projects!
