@@ -1,6 +1,6 @@
 # Hi, I'm Wajid Mohammad 👋
 
-🚀 Aspiring Data Scientist | Data Analytics Engineer  
+🚀 Data Analyst | Business Intelligence Analyst | Analytics Engineer  
 📍 Houston, TX, USA  
 
 ---
